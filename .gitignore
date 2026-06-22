@@ -1,0 +1,7 @@
+# Ignore compiled executables
+*.exe
+
+# Ignore local build artifacts or caches
+*.o
+*.obj
+*.out
